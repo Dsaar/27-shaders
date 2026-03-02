@@ -43,6 +43,7 @@ geometry.setAttribute('aRandom', new THREE.BufferAttribute(randoms, 1))
 const material = new THREE.ShaderMaterial({
     vertexShader: testVertexShader,
     fragmentShader: testFragmentShader,
+    side: THREE.DoubleSide,
     uniforms:
     {
         uFrequency: { value: new THREE.Vector2(10, 5) },
